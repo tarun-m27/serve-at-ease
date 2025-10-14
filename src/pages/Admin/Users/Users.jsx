@@ -366,16 +366,6 @@ const AdminUsers = () => {
     });
   };
 
-  if (isLoading && users.length === 0) {
-    return (
-      <div className="admin-users loading">
-        <div className="loading-spinner">
-          <div className="spinner"></div>
-          <p>Loading users...</p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="admin-users">

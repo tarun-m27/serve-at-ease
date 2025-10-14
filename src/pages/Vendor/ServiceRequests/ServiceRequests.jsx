@@ -335,16 +335,6 @@ const ServiceRequests = () => {
     );
   };
 
-  if (isLoading && requests.length === 0) {
-    return (
-      <div className="service-requests loading">
-        <div className="loading-spinner">
-          <div className="spinner"></div>
-          <p>Loading service requests...</p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="service-requests">

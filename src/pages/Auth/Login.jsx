@@ -445,10 +445,7 @@ const Auth = ({ onAuthSuccess, initialMode = 'login' }) => {
               disabled={isLoading}
             >
               {isLoading ? (
-                <>
-                  <span className="loading-spinner"></span>
-                  {authMode === 'login' ? 'Signing In...' : 'Creating Account...'}
-                </>
+                authMode === 'login' ? 'Signing In...' : 'Creating Account...'
               ) : (
                 authMode === 'login' ? 'Sign In' : 'Create Account'
               )}

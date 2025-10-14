@@ -216,16 +216,6 @@ const Booking = ({ serviceId, onBookingComplete }) => {
     }
   };
 
-  if (!serviceDetails) {
-    return (
-      <div className="booking-container loading">
-        <div className="loading-spinner">
-          <div className="spinner"></div>
-          <p>Loading booking form...</p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="booking-container">

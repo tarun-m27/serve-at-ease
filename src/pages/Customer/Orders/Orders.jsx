@@ -241,16 +241,6 @@ const Orders = () => {
     };
   };
 
-  if (isLoading) {
-    return (
-      <div className="orders-container loading">
-        <div className="loading-spinner">
-          <div className="spinner"></div>
-          <p>Loading your orders...</p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="orders-container">

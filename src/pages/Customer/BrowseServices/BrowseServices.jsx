@@ -280,16 +280,6 @@ const BrowseServices = () => {
     </div>
   );
 
-  if (isLoading) {
-    return (
-      <div className="browse-services loading">
-        <div className="loading-spinner">
-          <div className="spinner"></div>
-          <p>Loading services...</p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="browse-services">

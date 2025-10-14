@@ -325,16 +325,6 @@ const FraudPanel = () => {
     return severityMatch && statusMatch;
   });
 
-  if (isLoading && recentAlerts.length === 0) {
-    return (
-      <div className="fraud-panel loading">
-        <div className="loading-spinner">
-          <div className="spinner"></div>
-          <p>Loading fraud detection data...</p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="fraud-panel">

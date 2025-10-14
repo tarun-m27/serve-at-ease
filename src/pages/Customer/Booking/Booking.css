@@ -7,32 +7,6 @@
   margin: 0 auto;
 }
 
-.booking-container.loading {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.loading-spinner {
-  text-align: center;
-  padding: 4rem;
-}
-
-.spinner {
-  width: 50px;
-  height: 50px;
-  border: 4px solid #e9ecef;
-  border-top: 4px solid #0084b3;
-  border-radius: 50%;
-  animation: spin 1s linear infinite;
-  margin: 0 auto 1rem;
-}
-
-@keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-
 /* Header Section */
 .booking-header {
   background: white;
@@ -707,9 +681,6 @@
     transition: none;
   }
   
-  .spinner {
-    animation: none;
-  }
 }
 
 /* High contrast mode support */
